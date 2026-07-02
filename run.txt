@@ -1,0 +1,19 @@
+RUN INSTRUCTIONS
+
+1. Open Terminal
+
+
+2. Navigate to project directory:
+cd "C:\Users\Jude Jeff Foulstone\OneDrive\Desktop\simple-chatbot"
+
+
+3. Run the application:
+py app.py
+
+
+4. Open in browser:
+[http://127.0.0.1:5000](http://127.0.0.1:5000)
+
+
+5. Stop server:
+Ctrl + C
